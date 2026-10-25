@@ -2,7 +2,7 @@
 
 ## Consignes
 
-Écrire un programme qui analyse un mot de passe prédéfinis et indique son niveau de sécurité (faible, moyen ou fort).
+Écrivez un programme qui analyse un mot de passe prédéfinis et indique son niveau de sécurité (faible, moyen ou fort).
 
 La fonction `verifierMotDePasse` doit :
 
